@@ -1,9 +1,17 @@
 Welcome to the futbol wiki!
 
-I'm playing around with project documentation and want to document how each method works.
 
 
 # Classes
+
+## StatTracker
+
+### Attributes
+
+
+| Attribute    | Return Value | Example             |
+|--------------|--------------|---------------------|
+| @games       | Array of `Game` objects | [\<game1\>, \<game2\>, \<game3\>...] |
 
 ## Game
 
