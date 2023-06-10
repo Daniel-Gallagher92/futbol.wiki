@@ -14,9 +14,9 @@ Welcome to the futbol wiki!
 | @teams       | Array of `Team` objects | [\<team1\>, \<team2\>, \<team3\>...] |
 | @game_teams       | Array of `GameTeam` objects | [\<game_team1\>, \<game_team2\>, \<game_team3\>...] |
 
-## Game
+## `Game`
 
-### Attributes
+### `Attributes`
 
 The table below contains all the attributes for the `Game` class. Each attribute is available in the `attr_reader`.
 
