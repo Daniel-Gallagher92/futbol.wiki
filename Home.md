@@ -74,3 +74,27 @@ The table below contains all the attributes for the `Game` class. Each attribute
 | @home_goals   | integer      | 3                   |
 | @venue        | string       | Toyota Stadium      |
 | @venue_link   | string       | /api/v1/venues/null |
+
+## GameTeam
+
+### `GameTeam` Attributes
+
+The table below contains all the attributes for the `GameTeam` class. Each attribute is available in the `attr_reader`.
+
+| Attribute                 | Return Value | Example         |
+|---------------------------|--------------|-----------------|
+| @game_id                  | Integer      | 2012030221      |
+| @team_id                  | Integer      | 3               |
+| @HoA                      | String       | away            |
+| @result                   | String       | LOSS            |
+| @settled_in               | String       | OT              |
+| @head_coach               | String       | John Tortorella |
+| @goals                    | Integer      | 2               |
+| @shots                    | Integer      | 8               |
+| @tackles                  | Integer      | 44              |
+| @pim                      | Integer      | 8               |
+| @power_play_opportunities | Integer      | 3               |
+| @power_play_goals         | Integer      | 0               |
+| @face_off_win_percentage  | Float        | 44.8            |
+| @giveaways                | Integer      | 17              |
+| @takeaways                | Integer      | 7               |
