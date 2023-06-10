@@ -6,13 +6,17 @@ Welcome to the futbol wiki!
 
 ## StatTracker
 
-### `StatTracker` Attributes
+### Attributes
 
 | Attribute    | Return Value | Example             |
 |--------------|--------------|---------------------|
 | @games       | Array of `Game` objects | [\<game1\>, \<game2\>, \<game3\>...] |
 | @teams       | Array of `Team` objects | [\<team1\>, \<team2\>, \<team3\>...] |
 | @game_teams       | Array of `GameTeam` objects | [\<game_team1\>, \<game_team2\>, \<game_team3\>...] |
+
+### Methods
+
+---
 
 ## Game
 
