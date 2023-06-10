@@ -4,9 +4,9 @@ Welcome to the futbol wiki!
 
 # Classes
 
-## StatTracker
+## `StatTracker`
 
-### Attributes
+### `StatTracker` Attributes
 
 | Attribute    | Return Value | Example             |
 |--------------|--------------|---------------------|
