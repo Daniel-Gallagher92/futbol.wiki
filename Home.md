@@ -16,7 +16,7 @@ Welcome to the futbol wiki!
 
 ## `Game`
 
-### `Attributes`
+### `Game` Attributes
 
 The table below contains all the attributes for the `Game` class. Each attribute is available in the `attr_reader`.
 
