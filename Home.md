@@ -83,8 +83,8 @@ The table below contains all the attributes for the `GameTeam` class. Each attri
 
 | Attribute                 | Return Value | Example         |
 |---------------------------|--------------|-----------------|
-| @game_id                  | Integer      | 2012030221      |
-| @team_id                  | Integer      | 3               |
+| @game_id                  | String      | 2012030221      |
+| @team_id                  | String      | 3               |
 | @HoA                      | String       | away            |
 | @result                   | String       | LOSS            |
 | @settled_in               | String       | OT              |
